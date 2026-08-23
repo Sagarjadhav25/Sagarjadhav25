@@ -1,70 +1,115 @@
-# Hi, I'm Sagar Jadhav 👋
+<div align="center">
 
-### Software Developer · Android · Full-Stack
+# Sagar Jadhav
 
-I build practical software products with a focus on **mobile applications, backend systems, and clean product experiences**.
+### Software Developer · Android · Full-Stack · Product Builder
 
-- 🎓 Computer Science Engineering student
-- 📱 Building with **Kotlin, Jetpack Compose, Flutter & Dart**
-- ⚙️ Working with **Java, Spring Boot, React, PostgreSQL & Firebase**
-- 🥛 Currently building **DairyFlow** — a digital dairy management platform
-- 🌱 Focused on becoming a stronger software engineer through real-world projects
-- 📍 Nashik, Maharashtra, India
+Building practical software products with a focus on **mobile experiences, backend systems, and real-world problems**.
 
-## 🛠️ Tech Stack
+[![GitHub](https://img.shields.io/badge/GitHub-Sagarjadhav25-181717?style=flat-square&logo=github)](https://github.com/Sagarjadhav25)
+[![Location](https://img.shields.io/badge/Nashik%2C%20India-Developer-0A66C2?style=flat-square)](https://github.com/Sagarjadhav25)
 
-**Languages**
+</div>
 
-`Kotlin` `Java` `Dart` `JavaScript` `Python` `SQL`
+---
 
-**Mobile & Frontend**
+## 👋 About Me
 
-`Android` `Jetpack Compose` `Flutter` `React` `Vite` `Tailwind CSS`
+I'm a Computer Science Engineering student who enjoys turning ideas into usable software. I work across **Android, Flutter, frontend, and backend development**, with an emphasis on clean architecture and production-minded engineering.
 
-**Backend & Data**
+- 📱 Building mobile applications with **Kotlin, Jetpack Compose, Flutter & Dart**
+- ⚙️ Building backend systems with **Java, Spring Boot & REST APIs**
+- 🗄️ Working with **PostgreSQL, Firebase & Redis**
+- 🥛 Currently building **DairyFlow**, a digital dairy management platform
+- 🏥 Exploring **MedFriend**, a healthcare organizer built with Flutter
+- 🎯 Strengthening **DSA, core CS and software engineering fundamentals**
 
-`Spring Boot` `REST APIs` `PostgreSQL` `Firebase` `Redis`
+---
 
-**Tools & Infrastructure**
+## 🚀 What I'm Building
 
-`Git` `GitHub` `Docker` `AWS` `Android Studio` `VS Code`
-
-## 🚀 Featured Projects
-
-### 🏥 Healthcare App
-A Flutter-based healthcare application focused on building a modern mobile experience.
-
-**Flutter · Dart · Mobile Development**
-
-→ [View repository](https://github.com/Sagarjadhav25/healthcare-app)
+<table>
+<tr>
+<td width="50%">
 
 ### 🥛 DairyFlow
-A digital dairy management platform for dairy owners, collection centers, and farmers, with mobile and backend systems designed for real-world operations.
 
-**Flutter · Dart · Spring Boot · PostgreSQL · Firebase**
+A digital dairy management platform designed for dairy owners, collection centers, and farmers.
 
-### 🧴 DarmaScan
-An Android application exploring on-device image-based skin analysis with a modern Jetpack Compose interface.
+**Flutter · Spring Boot · PostgreSQL · Firebase**
 
-**Kotlin · Jetpack Compose · TensorFlow Lite · Firebase**
+</td>
+<td width="50%">
 
-→ [View repository](https://github.com/Sagarjadhav25/DarmaScan)
+### 🏥 MedFriend
 
-### 🛡️ Fraud Detection API
-A backend/API project exploring fraud detection workflows and machine-learning integration.
+A healthcare organizer focused on a clean mobile experience, structured architecture, localization, and secure client-side boundaries.
 
-**Python · REST API · Machine Learning**
+**Flutter · Riverpod · GoRouter · REST APIs**
 
-→ [View repository](https://github.com/Sagarjadhav25/fraud-detection-api)
+</td>
+</tr>
+</table>
 
-## 📈 What I'm Working Toward
+> Production repositories remain private. Public profile material contains only safe project information and documentation.
 
-I'm focused on building production-minded projects, strengthening **DSA and core CS fundamentals**, and preparing for software engineering opportunities.
+---
 
-> **Build it. Understand it. Ship it. Improve it.**
+## 🧩 Selected Work
 
-## 🤝 Let's Connect
+| Project | Focus | Stack |
+|---|---|---|
+| 🏥 **MedFriend** | Healthcare mobile experience | Flutter · Dart · Riverpod |
+| 🥛 **DairyFlow** | Dairy management platform | Flutter · Spring Boot · PostgreSQL |
+| 🧴 **DarmaScan** | Android + on-device ML | Kotlin · Compose · TFLite |
+| 🛡️ **Fraud Detection API** | Fraud detection workflows | Python · REST · ML |
 
-I'm interested in software engineering, Android development, full-stack systems, and building useful products.
+---
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sagarjadhav25-181717?style=for-the-badge&logo=github)](https://github.com/Sagarjadhav25)
+## 🛠️ Technology
+
+**Mobile**  
+`Kotlin` `Android` `Jetpack Compose` `Flutter` `Dart`
+
+**Frontend**  
+`React` `JavaScript` `Vite` `Tailwind CSS`
+
+**Backend**  
+`Java` `Spring Boot` `REST APIs`
+
+**Data & Infrastructure**  
+`PostgreSQL` `Firebase` `Redis` `Docker` `AWS`
+
+**Engineering**  
+`Git` `GitHub` `Android Studio` `VS Code`
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sagarjadhav25&show_icons=true&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sagarjadhav25&layout=compact&hide_border=true)
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+```text
+Build        → Real-world products
+Learn        → DSA + Core CS + System Design
+Improve      → Architecture + Code Quality
+Ship         → Useful, maintainable software
+```
+
+---
+
+<div align="center">
+
+### Build it. Understand it. Ship it. Improve it. 🚀
+
+</div>
