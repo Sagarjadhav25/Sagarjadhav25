@@ -8,7 +8,7 @@ I build practical software products with a focus on **backend systems, mobile ap
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sagarjadhav25-181717?style=flat-square&logo=github)](https://github.com/Sagarjadhav25)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sagar%20Jadhav-0A66C2?style=flat-square)](https://www.linkedin.com/in/sagar-jadhav-a48b08258/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-2563EB?style=flat-square)](https://github.com/Sagarjadhav25/sagar-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Projects-2563EB?style=flat-square)](https://sagarjadhav25.github.io/sagar-portfolio/)
 [![Google Play](https://img.shields.io/badge/Google%20Play-DairyFlow-34A853?style=flat-square&logo=googleplay)](https://play.google.com/store/apps/details?id=com.noventras.dairyflow)
 
 </div>
@@ -36,13 +36,15 @@ A Flutter mobile application for dairy owners, collection centers and farmers, c
 
 **Stack:** Flutter · Java · Spring Boot · PostgreSQL · Firebase · Docker
 
-[View DairyFlow on Google Play](https://play.google.com/store/apps/details?id=com.noventras.dairyflow)
+[Project case study](https://sagarjadhav25.github.io/sagar-portfolio/projects/dairyflow.html) · [View DairyFlow on Google Play](https://play.google.com/store/apps/details?id=com.noventras.dairyflow)
 
 ### 🧴 DarmaScan | Android + on-device machine learning
 
 An Android project exploring AI-assisted skin image analysis with an on-device machine learning model. It is an engineering demonstration, not a clinically validated diagnostic tool.
 
 **Stack:** Kotlin · Jetpack Compose · TensorFlow Lite · Firebase
+
+[Project case study](https://sagarjadhav25.github.io/sagar-portfolio/projects/darmascan.html)
 
 ### 🏥 MedFriend | Healthcare organizer
 
@@ -128,6 +130,6 @@ Ship         → Useful, maintainable software
 
 ### Build it. Understand it. Ship it. Improve it. 🚀
 
-[LinkedIn](https://www.linkedin.com/in/sagar-jadhav-a48b08258/) · [Portfolio repository](https://github.com/Sagarjadhav25/sagar-portfolio)
+[LinkedIn](https://www.linkedin.com/in/sagar-jadhav-a48b08258/) · [Live portfolio](https://sagarjadhav25.github.io/sagar-portfolio/) · [Portfolio source](https://github.com/Sagarjadhav25/sagar-portfolio)
 
 </div>
